@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Life</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://i.imgur.com/F2RJnRx.jpg') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 15px 30px;
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      padding: 12px 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #2980b9;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #e0f7fa;
+      transition: 0.3s ease;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2980b9;
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hostel Life</h1>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>About Hostel Life</h2>
+      <p>
+        Hostel life is a vibrant blend of independence, friendship, discipline, and joy. It helps students
+        build lifelong relationships and strengthens personal growth. From sharing food to laughing through
+        sleepless nights, hostel memories stay in the heart forever. It’s more than a living space—it's a
+        second home filled with learning and life lessons.
+      </p>
+      <img src="image.jpg.jpg" height="600" width="500">
+    </div>
+
+    <div class="card">
+      <h2>Weekly Food Menu</h2>
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>Breakfast</th>
+          <th>Lunch</th>
+          <th>Dinner</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Poha & Tea</td>
+          <td>Rice, Dal, Mix Veg</td>
+          <td>Chapati, Paneer Curry</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Idli & Sambhar</td>
+          <td>Jeera Rice, Rajma</td>
+          <td>Chapati, Aloo Gobi</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Paratha & Curd</td>
+          <td>Veg Biryani, Raita</td>
+          <td>Rice, Chole</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Upma & Tea</td>
+          <td>Rice, Sambar, Beans</td>
+          <td>Chapati, Egg Curry</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Sandwich & Juice</td>
+          <td>Khichdi, Papad</td>
+          <td>Chapati, Chicken Curry</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Dosa & Chutney</td>
+          <td>Veg Pulao, Curd</td>
+          <td>Rice, Veg Kurma</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>Bread Butter & Tea</td>
+          <td>Special Biryani, Sweet</td>
+          <td>Chapati, Special Thali</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Hostel Life. All rights reserved.
+  </footer>
+
+</body>
+</html>
